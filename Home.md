@@ -1,1 +1,0 @@
-Welcome to the plpgsql_check wiki!
